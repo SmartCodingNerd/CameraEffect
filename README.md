@@ -1,2 +1,2 @@
 # CameraEffect
-cool Cartoony effect (INVERTED
+cool Cartoony effect (INVERTED)
